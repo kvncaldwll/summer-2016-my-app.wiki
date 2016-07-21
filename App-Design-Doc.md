@@ -40,18 +40,18 @@ Snap a single photo capturing both sides of the story. Upload it your feed or sh
 * https://popapp.in/projects/579113649a4caf0628d8a0ea/preview
 
 #### External services
-* N/A
+* Parse, Heroku
 
 #### Views, View Controllers, and other Classes
 * Views
-  * 
+  * FriendSearchTableView, FeedTableView, PostScrollView, UserPosts
 * View Controllers
-  * [list all view controllers you will need]
+  * Photo, Feed, FriendSearch, PostComments, User
 * Other Classes
-  * [list any other classes you will need]
+  * PhotoTakingHelper, Post, 
 
 #### Data models
-* [list all Parse data models your app will need]
+* User, Post, Comments, Follow, FlaggedContent
 
 [Back to top ^](#)
 
