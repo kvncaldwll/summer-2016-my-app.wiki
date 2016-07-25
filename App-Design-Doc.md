@@ -1,5 +1,3 @@
-Welcome to the summer-2016-my-app wiki!
-
 ## Table of Contents
   * [App Design](#app-design)
     * [Objective](#objective)
@@ -22,13 +20,13 @@ Welcome to the summer-2016-my-app wiki!
 ### App Design
 
 #### Objective
-People like to take photos and people like to share. From their looks, where they are, to who they're with–– but a single photo has limited context. Don't just capture an instant, capture the world around you.
+[explain the goal of the app]
 
 #### Audience
-Do you use your phone to take pictures at that music festival, of that delicious food in front of you, at the protest you're attending?
+[who is this app targeting?]
 
 #### Experience
-Snap a single photo capturing both sides of the story. Upload it your feed or share it directly with anyone.
+[how will your users interact with this app?]
 
 [Back to top ^](#)
 
@@ -37,46 +35,46 @@ Snap a single photo capturing both sides of the story. Upload it your feed or sh
 ### Technical
 
 #### Screens
-* https://popapp.in/projects/579113649a4caf0628d8a0ea/preview
+* [list the different screens used in the app]
 
 #### External services
-* Parse, Heroku
+* [list which APIs or external services will your app use?]
 
 #### Views, View Controllers, and other Classes
 * Views
-  * FriendSearchTableView, FeedTableView, PostScrollView, UserPosts
+  * [list all views you will need]
 * View Controllers
-  * Photo, Feed, FriendSearch, PostComments, User
+  * [list all view controllers you will need]
 * Other Classes
-  * PhotoTakingHelper, Post, 
+  * [list any other classes you will need]
 
 #### Data models
-* User, Post, Comments, Follow, FlaggedContent
+* [list all Parse data models your app will need]
 
 [Back to top ^](#)
 
 ---
 
 ### MVP Milestones
-photo taking, upload, feed of people following, comments
+[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
 _planing your app_
-* prototype on paper
+* [goals for the week]
 
 #### Week 2
 _finishing a usable build_
-* layout, transitions
+* [goals for the week, should be finishing a usable app]
 
 #### Week 3
-* dual camera capture
+* [goals for the week]
 
 #### Week 4
-* feed upload, comments
+* [goals for the week, should be finishing all core features]
 
 #### Week 5
 _starting the polish_
-* UI design
+* [goals for the week]
 
 #### Week 6
 _submitting to the App Store_
